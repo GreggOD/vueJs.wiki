@@ -11,7 +11,9 @@ Initialize NPM and install some files. This directory should be blank at this po
 Run these one at a time in your terminal
 npm init (press enter all the way through)
 npm install vuejs --save
-npm install babel-loader webpack --save-dev
+npm install babel-core babel-loader babel-preset-es2015 babel-plugin-transform-runtime webpack --save-dev
+npm install css-loader style-loader vue-loader vue-html-load --save-dev
+npm install babel-runtime --save
 npm install modernizr --save
 touch index.html
 touch .gitignore
